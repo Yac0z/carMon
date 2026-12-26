@@ -46,3 +46,7 @@ scripts/certs/
 
 # scratch scripts
 scripts/.tmp-*
+
+# STM32 firmware build outputs (Eclipse / STM32CubeIDE)
+stm32/**/Debug/
+stm32/**/Release/
